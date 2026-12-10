@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "891984a7_1e9df727",
+        "filename": "arch/arm64/configs/vendor/sdmsteppe-perf_defconfig",
+        "patchSetId": 1
+      },
+      "lineNbr": 701,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-10T17:36:50Z",
+      "side": 1,
+      "message": "this seems wrong",
+      "range": {
+        "startLine": 701,
+        "startChar": 0,
+        "endLine": 701,
+        "endChar": 18
+      },
+      "revId": "0d7c30e8d84af40c017657d777fbe78134285b0c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
